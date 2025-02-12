@@ -1,13 +1,12 @@
-﻿using InstaConnect.Shared.Web.Extensions;
+﻿using InstaConnect.Shared.Presentation.Extensions;
 
-namespace InstaConnect.Gateway.Web.Extensions;
+namespace InstaConnect.Gateway.Presentation.Extensions;
 
 public static class ServiceCollectionExtensions
 {
-    public static IServiceCollection AddWebServices(this IServiceCollection serviceCollection, IConfiguration configuration)
+    public static IServiceCollection AddPresentation(this IServiceCollection serviceCollection, IConfiguration configuration)
     {
         serviceCollection
-            .AddJwtBearer(configuration)
             .AddAuthorizationPolicies()
             .AddCorsPolicies(configuration)
             .AddRateLimiterPolicies()
