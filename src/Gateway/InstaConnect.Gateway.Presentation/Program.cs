@@ -1,10 +1,13 @@
-using InstaConnect.Gateway.Web.Extensions;
-using InstaConnect.Shared.Web.Extensions;
-using InstaConnect.Shared.Web.Utilities;
+using InstaConnect.Gateway.Infrastructure.Extensions;
+using InstaConnect.Gateway.Presentation.Extensions;
+using InstaConnect.Shared.Presentation.Extensions;
+using InstaConnect.Shared.Presentation.Utilities;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddWebServices(builder.Configuration);
+builder.Services
+    .AddInfrastructure(builder.Configuration)
+    .AddPresentation(builder.Configuration);
 
 builder.Host.AddSerilog();
 
