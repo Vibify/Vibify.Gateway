@@ -4,7 +4,7 @@
 
 'area: docker':
   - changed-files:
-      - any-glob-to-any-file: ['**/Dockerfile', '**/.dockerignore', 'compose.yaml']
+      - any-glob-to-any-file: ['**/Dockerfile', '**/.dockerignore', 'docker/**']
 
 'documentation':
   - changed-files:
