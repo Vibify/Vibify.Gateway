@@ -23,7 +23,7 @@ docker build --tag gateway-svc .
 docker run --rm gateway-svc nginx -t
 ```
 
-To run it with the services behind it, use [Vibify.Infrastructure](https://github.com/Vibify/Vibify.Infrastructure).
+To run it with the services behind it, use [the full stack in Vibify.Common](https://github.com/Vibify/Vibify.Common/tree/master/infrastructure).
 
 ## Releasing
 
@@ -33,12 +33,11 @@ Push a `v<version>` tag. CI then publishes the `ghcr.io/vibify/gateway-svc` imag
 
 | Repository | Purpose |
 |---|---|
-| [Vibify.Common](https://github.com/Vibify/Vibify.Common) | Shared building blocks and test helpers, published as NuGet packages |
+| [Vibify.Common](https://github.com/Vibify/Vibify.Common) | Shared building blocks and test helpers, published as NuGet packages, and the Docker Compose stacks that run the platform |
 | [Vibify.Identity](https://github.com/Vibify/Vibify.Identity) | Users, authentication (JWT and refresh tokens), email confirmation and password reset |
 | [Vibify.Posts](https://github.com/Vibify/Vibify.Posts) | Posts, comments and likes |
 | [Vibify.Chats](https://github.com/Vibify/Vibify.Chats) | Chats and real-time messaging (SignalR) |
 | [Vibify.Follows](https://github.com/Vibify/Vibify.Follows) | Follower relationships and real-time follow notifications (SignalR) |
-| [Vibify.Infrastructure](https://github.com/Vibify/Vibify.Infrastructure) | Docker Compose stacks that run the Vibify platform |
 
 ## License
 
