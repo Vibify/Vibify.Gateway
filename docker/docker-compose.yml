@@ -48,7 +48,7 @@ x-service: &service
 services:
   identity-svc:
     <<: *service
-    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}identity-svc:${IDENTITY_VERSION:-1.0.2}
+    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}identity-svc:${IDENTITY_VERSION:-1.0.3}
     deploy:
       replicas: ${IDENTITY_REPLICAS:-2}
     environment:
@@ -62,7 +62,7 @@ services:
 
   posts-svc:
     <<: *service
-    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}posts-svc:${POSTS_VERSION:-1.0.2}
+    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}posts-svc:${POSTS_VERSION:-1.0.3}
     deploy:
       replicas: ${POSTS_REPLICAS:-2}
     environment:
@@ -72,7 +72,7 @@ services:
 
   chats-svc:
     <<: *service
-    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}chats-svc:${CHATS_VERSION:-1.0.2}
+    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}chats-svc:${CHATS_VERSION:-1.0.3}
     deploy:
       replicas: ${CHATS_REPLICAS:-2}
     environment:
@@ -82,7 +82,7 @@ services:
 
   follows-svc:
     <<: *service
-    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}follows-svc:${FOLLOWS_VERSION:-1.0.2}
+    image: ${DOCKER_REGISTRY-ghcr.io/vibify/}follows-svc:${FOLLOWS_VERSION:-1.0.3}
     deploy:
       replicas: ${FOLLOWS_REPLICAS:-2}
     environment:
